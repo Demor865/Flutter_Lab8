@@ -1,17 +1,45 @@
-# photo_of_the_day_kolesnikov
+# Фото дня
 
-A new Flutter project.
+Приложение на Flutter, которое загружает случайные фото с имитацией сетевой задержки (асинхронность).
 
-## Getting Started
+## Автор
 
-This project is a starting point for a Flutter application.
+Колесников Влад, группа ИСП-241, дата сдачи 28.11.2026.
 
-A few resources to get you started if this is your first Flutter project:
+## Стек
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Flutter
+- Dart
+- Платформа: Web (Chrome)
+- Пакет: http
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Скриншот
+
+![Скриншот](img/step2_kolesnikov.png)
+
+## Структура проекта
+
+- `lib/main.dart` — точка входа, MaterialApp.
+- `lib/photo_page.dart` — главный экран с логикой загрузки фото (async/await).
+- `assets/images/` — локальные изображения для демонстрации.
+
+## Как запустить
+
+```bash
+git clone <https://github.com/Demor865/Flutter_Lab8>
+cd photo_of_the_day_kolesnikov
+flutter pub get
+flutter run -d chrome
+```
+
+## Что изучили
+
+- Понятие асинхронности, Future и async/await.
+
+- Имитация сетевой задержки с помощью Future.delayed.
+
+- Управление состояниями загрузки (loading, error, success) через setState.
+
+- Работа с локальными ассетами (Image.asset).
+
+- Оформление README и ведение Git-репозитория.
